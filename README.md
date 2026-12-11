@@ -63,17 +63,39 @@ Y= A⊕B
 
 
 **PROGRAM**
-
+~~~
+//exp1- Logic gates
+module Exp1DE (a,b,c,d,e,x,y,z);
+input a,b;
+output c,d,e,x,y,z;
+and(c,a,b);
+or(d,a,b);
+xor(e,a,b);
+nand (x,a,b);
+nor (y,a,b);
+xnor (z,a,b);
+endmodule
+~~~
 Program for logic gates and verify its truth table in quartus using Verilog programming
 
- Developed by: RegisterNumber: 
+ Developed by:DEEPIKA.U
+ RegisterNumber: 212225040060
  
 **Logic symbol & Truthtable**
 
+<img width="891" height="588" alt="de ex1" src="https://github.com/user-attachments/assets/3f0bda51-fdce-48fb-acc1-664cd7ae333c" />
+
 **RTL realization Output:** 
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-22 112816" src="https://github.com/user-attachments/assets/aa27a763-d0b4-4ff0-9bc1-0d8f1f250837" />
+
 
 **RTL**
 
+<img width="1920" height="1080" alt="Screenshot 2026-10-23 101003" src="https://github.com/user-attachments/assets/5fe096fd-61d2-44b3-8ad1-d4b564ead1df" />
+
+
 **Result:**
 
+study and verify the truth table of logic gates in Quartus II using Verilog programming was successfully executed
 
